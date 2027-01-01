@@ -1,5 +1,4 @@
 import ReactGA from "react-ga";
-import logo from './logo.svg';
 import './App.css';
 import { Component } from 'react';
 import $ from "jquery";
@@ -7,6 +6,7 @@ import Header from "./Components/Header";
 import About from "./Components/About";
 import Contact from "./Components/Contact";
 import Resume from "./Components/Resume";
+import Portfolio from "./Components/Portfolio";
 
 class App extends Component {
   constructor(props) {
@@ -46,6 +46,7 @@ class App extends Component {
         <Header data={this.state.resumeData.main} />
         <About data={this.state.resumeData.main} />
         <Resume data={this.state.resumeData.resume} />
+        <Portfolio data={this.state.resumeData.portfolio} />
         <Contact data={this.state.resumeData.main} />
       </div>
     )
