@@ -16,5 +16,62 @@
             "zip": "66118"
         },
         "resumedownload": "https://github.com/Hotdawgg-04"
+    },
+
+    "resume": {
+        "education": [
+            {
+                "school": "UPN Veteran Jawa Timur",
+                "degree": "Undergraduate Computer Science",
+                "graduated": "Undergraduate",
+                "description": "I am joining Coding Camp Progressif Program Full Stack Developer Dicoding x DBS Foundation Batch 2"
+            },
+            {
+                "school": "SMKN 1 Blitar ",
+                "degree": "Electrical Engineering",
+                "graduated": "Juli 2023",
+                "description": "-"
+            }
+        ],
+        "work": [
+            {
+                "company": "PT. Mencari Cinta sejati",
+                "tittle": "Software Engineer",
+                "years": "April 2023 - January 2026 ",
+                "description": "Creating a web and maintenance"
+            },
+            {
+                "company": "My Skill id",
+                "tittle": "Software Engineer",
+                "years": "April 2025 - January 2026 ",
+                "description": "Creating a mobile application"
+            }
+        ],
+        "skills": [
+            {
+                "name": "Java",
+                "level": "90%"
+            },
+            {
+                "name": "Python",
+                "level": "70%"
+            },
+            {
+                "name": "React",
+                "level": "85%"
+            },
+            {
+                "name": "Vue Js",
+                "level": "88%"
+            },
+            {
+                "name": "Kotlin",
+                "level": "95%"
+            },
+            {
+                "name": "PHP",
+                "level": "88%"
+            }
+        ]
     }
 }
