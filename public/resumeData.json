@@ -1,9 +1,20 @@
 {
-    "main":{
-        "name" : "Christian Starly",
-        "description" : "I am a programmer",
-        "image" : "profilepic.jpg",
-        "github" : "https://github.com/Hotdawgg-04",
-        "project" : "https://github.com/Hotdawgg-04"
+    "main": {
+        "name": "Christian Starly",
+        "description": "I am a programmer",
+        "image": "profilepic.jpg",
+        "github": "https://github.com/Hotdawgg-04",
+        "project": "https://github.com/Hotdawgg-04",
+        "bio": "Ini adalah section bio ,aku",
+        "contactmessage": "Hello, here i am",
+        "email": "chanstarly2@gmail.com",
+        "phone": "089536057123",
+        "adress": {
+            "street": "jl.kenangan senja",
+            "city": "Blitar",
+            "state": "Jawa",
+            "zip": "66118"
+        },
+        "resumedownload": "https://github.com/Hotdawgg-04"
     }
 }
